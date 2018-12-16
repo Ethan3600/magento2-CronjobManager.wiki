@@ -36,4 +36,4 @@ There are two ways you can help make this project better:
 
 If you spot an issue, please log it in [the bug tracking system](https://github.com/Ethan3600/magento2-CronjobManager/issues).
 
-If you want you wish to contribute code (bless your heart :pray:) please see our contribution guidelines page.
+If you want you wish to contribute code (bless your heart :pray:) please see our [contribution guidelines page](https://github.com/Ethan3600/magento2-CronjobManager/wiki/Contribution-Guidelines).
